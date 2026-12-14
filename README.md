@@ -1,12 +1,12 @@
 # Hi, I'm Ashutosh Kumar <br> 👋 **Senior Software Quality Analyst (Ex-TCSer)** <br> Playwright Automation Tester <br> 👨‍💻 **Full Stack Tester** <br> 🚀 **Open Source Contributor** <br>  💻 **Tech Enthusiast**
- 7+ Years of Experience | Manual Testing | Automation Testing | SDLC | STLC | Playwright |<br> |Javascript
+ 8+ Years of Experience | Manual Testing | Automation Testing | SDLC | STLC | Playwright |<br> |Javascript
  | Git | GitHub | Page Object Model | DOM | JIRA | Regression Testing | API | Postman | Azure | <br>
  
  Professional Quality analyst with 7+ years of experience in software quality process. Involved in end to end
 testing with a solid understanding of Test Planning, Test Design, Test Execution and Defect Reporting &
 Tracking.
 
-Accomplished Senior Quality Analyst with 7+ years of experience in software quality processes, specializing in
+Accomplished Senior Quality Analyst with 8+ years of experience in software quality processes, specializing in
 end-to-end testing. Expertly planned, designed, executed tests, and managed defects. Led testing efforts
 for 10+ projects, driving a 30% reduction in defects and enhancing delivery timelines by 20%.
 
