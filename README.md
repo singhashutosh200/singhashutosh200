@@ -25,8 +25,8 @@ for 10+ projects, driving a 30% reduction in defects and enhancing delivery time
 - **Playwright** & **Javascript**
 
  ## 🔗 Connect with me:
-- [LinkedIn]([https://www.linkedin.com/in/yourprofile/](https://www.linkedin.com/in/ashutoshkumar-ramp))
-- [Twitter]([https://twitter.com/yourhandle](https://x.com/singhashutosh00))
+- [LinkedIn](https://www.linkedin.com/in/ashutoshkumar-ramp)
+- [Twitter](https://x.com/singhashutosh00)
 - [Portfolio](
 https://singhashutosh200.github.io/portfolio/)
 
