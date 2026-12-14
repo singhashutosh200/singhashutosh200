@@ -4,7 +4,9 @@
 
 Accomplished Senior Quality Analyst with 8+ years of experience in software quality processes, specializing in
 end-to-end testing. Expertly planned, designed, executed tests, and managed defects. Led testing efforts
-for 10+ projects, driving a 30% reduction in defects and enhancing delivery timelines by 20%.Involved in end to end
+for 10+ projects, driving a 30% reduction in defects and enhancing delivery timelines by 20%.
+
+Involved in end to end
 testing with a solid understanding of Test Planning, Test Design, Test Execution and Defect Reporting &
 Tracking.
 
