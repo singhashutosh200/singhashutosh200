@@ -27,8 +27,8 @@ for 10+ projects, driving a 30% reduction in defects and enhancing delivery time
  ## 🔗 Connect with me:
 - [LinkedIn]([https://www.linkedin.com/in/yourprofile/](https://www.linkedin.com/in/ashutoshkumar-ramp))
 - [Twitter]([https://twitter.com/yourhandle](https://x.com/singhashutosh00))
-- [Portfolio]([https://yourportfolio.com](
-https://singhashutosh200.github.io/portfolio/))
+- [Portfolio](
+https://singhashutosh200.github.io/portfolio/)
 
 
 
